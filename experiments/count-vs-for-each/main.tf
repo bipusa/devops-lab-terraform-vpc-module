@@ -5,7 +5,7 @@ terraform {
 }
 
 locals {
-  zones = ["us-east-1a", "us-east-1b", "us-east-1c"]
+  zones = [ "us-east-1a","us-east-1b", "us-east-1c"]
 }
 
 # Version 1: count. Every resource is identified by its POSITION in the list.
